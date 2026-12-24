@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: miau-focus@zuzk1 1.0\n"
+"Project-Id-Version: miau-focus@zuzk1 0.0.1\n"
 "Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-applets/issues\n"
 "POT-Creation-Date: 2026-12-24 12:00-0600\n"
 "PO-Revision-Date: 2026-12-24 12:00-0600\n"
