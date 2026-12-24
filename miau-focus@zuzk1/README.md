@@ -12,3 +12,7 @@ Choose when you start and when you finish. Miau Focus splits that time into 4 fo
 - Available in 15 languages
 
 The cat only moves while the window is open. On a slow computer you can turn the animation off in the settings.
+
+## License
+
+The code is free software under the GPL-3.0. The Miau Focus name, logo and cat belong to Zuzk1.

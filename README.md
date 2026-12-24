@@ -12,6 +12,7 @@ Gratis · Sin anuncios · Funciona sin internet
 ![Cinnamon](https://img.shields.io/badge/Cinnamon-6.8-DC682E?style=flat-square&logo=cinnamon&logoColor=white)
 ![Linux Mint](https://img.shields.io/badge/Linux%20Mint-applet-86BE43?style=flat-square&logo=linuxmint&logoColor=white)
 ![Idiomas](https://img.shields.io/badge/idiomas-15-8E7CC3?style=flat-square)
+![Licencia](https://img.shields.io/badge/licencia-GPL--3.0-E4572E?style=flat-square)
 ![Privacidad](https://img.shields.io/badge/datos%20recopilados-0-2E7D32?style=flat-square)
 
 [**Instalar**](#instalar) · [La app para Android](https://github.com/Zuzk1/miau-focus) · [English](#in-english)
@@ -91,3 +92,7 @@ Miau Focus is a quiet study timer for the Cinnamon panel, with a cat that keeps 
 ## Créditos
 
 Hecho por [Zuzk1](https://github.com/Zuzk1), a partir de su app [Miau Focus](https://github.com/Zuzk1/miau-focus).
+
+## Licencia
+
+El código es software libre bajo la [GPL-3.0](LICENSE): puedes usarlo, estudiarlo y modificarlo, y si lo compartes debe seguir siendo libre. El nombre, el logo y el gato de Miau Focus son de Zuzk1.
